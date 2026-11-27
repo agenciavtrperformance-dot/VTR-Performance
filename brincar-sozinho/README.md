@@ -25,3 +25,7 @@ Compacte `index.html` e `_headers` num `.zip`, com os dois na raiz do arquivo. N
 | `InitiateCheckout` | No clique em "Quero o Brincar Sozinho" (valor R$ 19,90) ou "Quero as Férias Completas" (valor R$ 29,90) |
 
 A compra (`Purchase`) é registrada pela Cakto: configure o mesmo pixel nos dois produtos de lá.
+
+## Repasse de UTM para o checkout
+
+Os parâmetros da URL da página (`utm_source`, `utm_medium`, `utm_campaign`, `fbclid` etc.) vão junto para os dois links da Cakto. Exemplo: quem chega em `brincar.vtrperformance.com.br/?utm_source=instagram&utm_medium=reels` cai em `pay.cakto.com.br/ybpum9b_1379817?utm_source=instagram&utm_medium=reels`. Assim a Cakto mostra de onde veio cada venda.

@@ -283,7 +283,7 @@ src="https://www.facebook.com/tr?id=1512055977691996&ev=PageView&noscript=1"
   </div>
 </footer>
 <script>
-/* Eventos do Meta Pixel: ViewContent ao rolar 50% da página e InitiateCheckout nos botões de compra */
+/* Meta Pixel (ViewContent ao rolar 50% e InitiateCheckout nos botões de compra) e repasse das UTMs para o checkout */
 (function(){
   var vistos=false;
   function rolagem(){
@@ -293,6 +293,12 @@ src="https://www.facebook.com/tr?id=1512055977691996&ev=PageView&noscript=1"
   }
   addEventListener('scroll',rolagem,{passive:true});
   var planos={'buy-a':{nome:'Brincar Sozinho',valor:19.90},'buy-b':{nome:'Férias Completas',valor:29.90}};
+  /* Repasse das UTMs (e demais parâmetros da URL) para os links de checkout da Cakto */
+  var entrada=new URLSearchParams(location.search);
+  Object.keys(planos).forEach(function(id){
+    var a=document.getElementById(id);if(!a)return;
+    try{var u=new URL(a.href);entrada.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v);});a.href=u.toString();}catch(e){}
+  });
   Object.keys(planos).forEach(function(id){
     var a=document.getElementById(id);if(!a)return;
     a.addEventListener('click',function(e){
