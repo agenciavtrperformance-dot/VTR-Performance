@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brincar Sozinho</title>
+<meta name="description" content="30 brincadeiras de autonomia para crianças de 3 a 8 anos brincarem enquanto você trabalha por perto. Sem tela, com o que tem em casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<!-- META PIXEL: colar aqui o código do pixel antes de publicar no domínio final -->
+<style>
+/* VOICE: acolhedora, prática, sem culpa — fala com pai e mãe que trabalham
+   IDEA: a página se comporta como o próprio material: fichas, cartões recortáveis e fita crepe
+   PICTURE: cena desenhada — adulto no notebook, criança no chão com a cidade de fita crepe
+   COLOUR/TYPE: amarelo de fita crepe dominante, azul-marinho de tinta, coral de destaque; Baloo 2 + Nunito (iguais ao PDF)
+   LAYOUT: faixas cheias; herói com cena; planos lado a lado; FAQ em uma coluna */
+:root{color-scheme:light dark;--bg:light-dark(#FFF7EC,#151B2C);--ink:light-dark(#24304F,#F3EEE4);--card:light-dark(#fff,#1F2740);--yel:#FFC845;--cor:#FF7B5C;--navy:#24304F;--line:light-dark(rgba(36,48,79,.14),rgba(255,255,255,.14))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,58px)}h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1140px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Baloo 2';font-weight:800;font-size:24px}.logo span{color:var(--cor)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;background:var(--cor);color:#fff;font-weight:800;text-decoration:none;font-size:18px;box-shadow:0 4px 0 #C9553C;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.btn.alt{background:var(--navy);box-shadow:0 4px 0 #111a30}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .lead{font-size:20px;max-width:34ch}
+.mini{font-size:14px;opacity:.75;margin-top:12px}
+.scene{background:var(--yel);border-radius:28px;aspect-ratio:5/4;position:relative;overflow:hidden}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.yel{background:var(--yel);color:var(--navy)}
+.navy{background:var(--navy);color:#F3EEE4}
+.pain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}
+.pain div{background:rgba(255,255,255,.55);border-radius:18px;padding:20px;font-weight:700}
+.pain b{display:block;font-family:'Baloo 2';font-size:30px;line-height:1}
+.big{font-family:'Baloo 2';font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.step{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.step i{font-style:normal;display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--yel);color:var(--navy);align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;font-size:22px;margin-bottom:10px}
+.inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.ficha{background:var(--card);border-radius:22px;overflow:hidden;border:1px solid var(--line);transform:rotate(-1.2deg);box-shadow:0 14px 30px rgba(36,48,79,.15)}
+.ficha .hd{background:#4A90E2;color:#fff;padding:18px 22px}
+.ficha .hd small{font-weight:800;font-size:13px;opacity:.9}
+.chips span{display:inline-block;background:rgba(255,255,255,.22);border-radius:99px;padding:2px 12px;margin:0 6px 6px 0;font-size:14px;font-weight:800}
+.ficha .bd{padding:18px 22px}
+.bubble{border:2.5px solid var(--ink);border-radius:18px;padding:12px 16px;font-weight:800;margin:6px 0 14px}
+.tape{display:inline-block;background:var(--yel);color:var(--navy);padding:2px 10px;font-weight:800;transform:rotate(-1deg)}
+ul.ok{list-style:none;padding:0;margin:0}ul.ok li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid var(--line)}
+ul.ok li::before{content:'';position:absolute;left:4px;top:15px;width:14px;height:8px;border-left:3px solid var(--cor);border-bottom:3px solid var(--cor);transform:rotate(-45deg)}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.cat{background:var(--card);border-radius:18px;padding:18px;border-top:6px solid var(--c)}
+.cat h3{font-size:19px;color:var(--c)}.cat p{font-size:15px;margin:0}
+.safe{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:24px;align-items:stretch}
+.plan{background:var(--card);border-radius:24px;padding:28px;border:2px solid var(--line);display:flex;flex-direction:column}
+.plan.best{border-color:var(--cor);position:relative}
+.plan.best::before{content:'Mais completo';position:absolute;top:-14px;left:24px;background:var(--cor);color:#fff;font-weight:800;font-size:14px;padding:3px 12px;border-radius:99px}
+.price{font-family:'Baloo 2';font-weight:800;font-size:46px;line-height:1;margin:8px 0 4px;white-space:nowrap}
+.price small{font-size:18px}
+.plan ul{flex:1;margin-bottom:18px}
+.plan .btn{width:100%}
+.guar{display:flex;gap:20px;align-items:center;background:var(--card);border-radius:22px;padding:22px;border:1px solid var(--line);margin-top:24px}
+.seal{flex:none;width:86px;height:86px;border-radius:50%;background:var(--yel);color:var(--navy);display:flex;align-items:center;justify-content:center;flex-direction:column;font-family:'Baloo 2';font-weight:800;line-height:.9;font-size:32px}
+.seal small{font-size:14px}
+details{background:var(--card);border-radius:16px;margin-bottom:12px;border:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 20px;font-weight:800;min-height:44px;list-style-position:outside}
+details p{padding:0 20px 16px;margin:0}
+footer{padding:28px max(5vw,16px);font-size:14px;opacity:.8;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){.kid{animation:bob 2.6s ease-in-out infinite;transform-origin:center bottom}@keyframes bob{50%{transform:translateY(-4px)}}}
+@media(max-width:820px){.hero,.inside,.safe{grid-template-columns:minmax(0,1fr)}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pain,.steps,.plans,.cats{grid-template-columns:minmax(0,1fr)}.ficha{transform:none}.top .btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="logo">Brincar <span>Sozinho</span></div>
+  <a class="btn" href="#planos">Ver os planos</a>
+</header>
+
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Seu filho brinca sozinho. Você trabalha por perto.</h1>
+      <p class="lead">30 brincadeiras de autonomia para crianças de 3 a 8 anos, sem tela e com o que você já tem em casa. Prepare em 2 minutos, explique em 1.</p>
+      <a class="btn" href="#planos">Quero as brincadeiras</a>
+      <div class="mini">A partir de R$ 19,90 · acesso imediato por e-mail · garantia de 7 dias</div>
+    </div>
+    <div class="scene" role="img" aria-label="Desenho: um adulto trabalha no notebook na mesa enquanto uma criança brinca no chão com carrinhos numa cidade de fita crepe">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+        <rect width="500" height="400" fill="#FFC845"/>
+        <rect y="285" width="500" height="115" fill="#F5B52E"/>
+        <rect x="40" y="40" width="130" height="95" rx="10" fill="#FFE29A"/><rect x="40" y="86" width="130" height="5" fill="#F5B52E"/><rect x="103" y="40" width="5" height="95" fill="#F5B52E"/>
+        <!-- mesa e adulto -->
+        <rect x="250" y="190" width="210" height="14" rx="4" fill="#24304F"/><rect x="268" y="204" width="10" height="90" fill="#24304F"/><rect x="432" y="204" width="10" height="90" fill="#24304F"/>
+        <circle cx="390" cy="120" r="26" fill="#C98B62"/><path d="M364 116a26 26 0 0 1 52 0c0-18-12-30-26-30s-26 12-26 30z" fill="#3B2A22"/>
+        <rect x="356" y="146" width="70" height="60" rx="20" fill="#FF7B5C"/>
+        <rect x="300" y="150" width="70" height="42" rx="5" fill="#E9EEF7"/><rect x="292" y="188" width="88" height="6" rx="3" fill="#C5CEDF"/>
+        <circle cx="335" cy="170" r="7" fill="#FFC845"/>
+        <path d="M368 140q-14 -6 -10 -24" stroke="#24304F" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="364" cy="120" r="6" fill="#24304F"/>
+        <!-- cidade de fita no chão -->
+        <g stroke="#FFF7EC" stroke-width="12" stroke-linecap="round" opacity=".95">
+          <path d="M30 340H250"/><path d="M120 300V390"/><path d="M190 312L240 312"/>
+        </g>
+        <g fill="none" stroke="#F5B52E" stroke-width="2" stroke-dasharray="6 6"><path d="M30 340H250"/><path d="M120 300V390"/></g>
+        <rect x="200" y="294" width="28" height="22" fill="#4A90E2"/><rect x="232" y="300" width="20" height="16" fill="#3BAA6E"/>
+        <g><rect x="52" y="330" width="34" height="16" rx="5" fill="#E0533D"/><circle cx="60" cy="348" r="5" fill="#24304F"/><circle cx="78" cy="348" r="5" fill="#24304F"/></g>
+        <g><rect x="112" y="356" width="16" height="28" rx="5" fill="#2BB0B0"/></g>
+        <!-- criança -->
+        <g class="kid">
+          <circle cx="168" cy="250" r="22" fill="#A86E4A"/><path d="M146 246a22 22 0 0 1 44 0c-4-14-12-20-22-20s-18 6-22 20z" fill="#24304F"/>
+          <path d="M144 300q24-34 48 0z" fill="#3BAA6E"/><rect x="146" y="268" width="44" height="34" rx="14" fill="#3BAA6E"/>
+          <path d="M146 290q-22 14 -34 40" stroke="#A86E4A" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <circle cx="160" cy="250" r="2.5" fill="#24304F"/><circle cx="176" cy="250" r="2.5" fill="#24304F"/><path d="M162 260q6 5 12 0" stroke="#24304F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </g>
+        <!-- balão de pensamento -->
+        <rect x="250" y="235" width="150" height="40" rx="14" fill="#fff"/><text x="325" y="261" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="17" fill="#24304F">reunião 10h ✓</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band yel">
+  <div class="wrap">
+    <h2>Você conhece essa manhã</h2>
+    <div class="pain">
+      <div><b>9h58</b>A reunião começa em dois minutos e a criança acabou de acordar.</div>
+      <div><b>3ª vez</b>"Tô entediado." E ainda é segunda-feira de manhã.</div>
+      <div><b>1 opção</b>A única coisa que segura seu filho é o tablet. E isso pesa.</div>
+    </div>
+    <p class="big">Tela não é crime. Só não precisa ser a única opção.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div class="step"><i>1</i><h3>Escolha</h3><p>Pela tabela de idade, tempo e bagunça. Ou deixe a criança sortear um cartão ilustrado.</p></div>
+      <div class="step"><i>2</i><h3>Prepare em 2 minutos</h3><p>Antes da reunião, com fita crepe, caixa, lençol ou almofada. Nada para comprar.</p></div>
+      <div class="step"><i>3</i><h3>Explique em 1 minuto</h3><p>Cada ficha traz a frase pronta para dizer à criança e o combinado da hora em que você volta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap inside">
+    <div class="ficha" aria-label="Exemplo de ficha do material">
+      <div class="hd"><small>01 · Montar e construir</small><h3 style="font-size:30px;margin:4px 0 10px">Cidade de fita crepe</h3><div class="chips"><span>3 a 7 anos</span><span>20 a 40 min</span><span>pouca bagunça</span></div></div>
+      <div class="bd">
+        <b>Prepare (até 2 min)</b><p>Cole no chão duas ruas que se cruzam, um estacionamento com 4 vagas e um quadrado que vai ser a garagem.</p>
+        <b>Diga para a criança</b>
+        <div class="bubble">“Essa cidade é sua. Os carros precisam passear por todas as ruas, parar no estacionamento e dormir na garagem.”</div>
+        <span class="tape">Segurança:</span> em piso de madeira, teste a fita num cantinho antes.
+      </div>
+    </div>
+    <div>
+      <h2>O que vem no material</h2>
+      <ul class="ok">
+        <li><b>30 fichas</b>, uma por página: material, preparo, o que dizer, como fazer durar mais e o cuidado de segurança.</li>
+        <li><b>30 cartões ilustrados</b> para a criança escolher sozinha, mesmo sem saber ler.</li>
+        <li><b>Cartões de missão e de histórias</b> para as brincadeiras de montar e inventar.</li>
+        <li><b>Placa da porta</b> em três cores para combinar quando pode interromper.</li>
+        <li><b>Guia de segurança</b> com as regras que valem para tudo.</li>
+        <li>PDF para ler no celular ou imprimir. 45 páginas.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>30 brincadeiras em 6 tipos</h2>
+    <div class="cats">
+      <div class="cat" style="--c:#4A90E2"><h3>Montar e construir</h3><p>Cidade de fita crepe, caixa que vira casa, cabana da leitura, missões de blocos, torre de copos, pista de bolinha.</p></div>
+      <div class="cat" style="--c:#E86A92"><h3>Faz de conta</h3><p>Mercadinho, restaurante, teatro de meia, salão dos bonecos, viagem de trem, museu dos brinquedos.</p></div>
+      <div class="cat" style="--c:#F29E1F"><h3>Caça e desafio</h3><p>Caça às cores, caça aos tesouros, missão detetive, memória das meias, quebra-cabeça de caixa.</p></div>
+      <div class="cat" style="--c:#8C6AD9"><h3>Arte</h3><p>Pintura com fita, carimbo de rolha, padaria de massinha, diário de férias, desenhar a história ouvida.</p></div>
+      <div class="cat" style="--c:#3BAA6E"><h3>Movimento</h3><p>Teia de aranha na porta, boliche de garrafa, chão de lava, pintura com água.</p></div>
+      <div class="cat" style="--c:#2BB0B0"><h3>Calmas e sensoriais</h3><p>Tampinhas por cor, caixa do tesouro de arroz, prendedores coloridos, sorteio de histórias.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band navy">
+  <div class="wrap safe">
+    <div>
+      <h2>"Sozinho" não quer dizer sem ninguém olhando</h2>
+      <p>Quer dizer com autonomia. Você continua em casa, perto o bastante para ouvir. Por isso o material é para crianças de <b>3 a 8 anos</b>, deixa de fora bexiga, ímãs, tesoura sem adulto e brincadeiras com água parada, e combina com a criança que ela pode te chamar <b>sempre</b> que se machucar ou ficar com medo.</p>
+      <p style="opacity:.8">Os tempos de cada brincadeira são médias. Nos primeiros dias dura menos, e é normal: brincar sozinho se aprende.</p>
+    </div>
+    <ul class="ok" style="--line:rgba(255,255,255,.15)">
+      <li>Peças pequenas só a partir de 3 anos</li>
+      <li>Tudo no chão, nada de subir em móveis</li>
+      <li>Cômodos combinados antes</li>
+      <li>Tintas e massinhas laváveis</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="planos">
+  <div class="wrap">
+    <h2>Escolha o seu plano</h2>
+    <p>Pagamento único. Você recebe o acesso no e-mail assim que o pagamento é aprovado.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Brincar Sozinho</h3>
+        <div class="price">R$ 19<small>,90</small></div>
+        <p class="mini" style="margin:0 0 12px">pagamento único</p>
+        <ul class="ok">
+          <li>30 brincadeiras de autonomia</li>
+          <li>30 cartões ilustrados para a criança escolher</li>
+          <li>Cartões de missão e de histórias</li>
+          <li>Placa da porta e guia de segurança</li>
+        </ul>
+        <a class="btn alt" id="buy-a" href="https://pay.cakto.com.br/ybpum9b_1379817">Quero o Brincar Sozinho</a>
+      </div>
+      <div class="plan best">
+        <h3>Férias Completas</h3>
+        <div class="price">R$ 29<small>,90</small></div>
+        <p class="mini" style="margin:0 0 12px">pagamento único</p>
+        <ul class="ok">
+          <li><b>Tudo do Brincar Sozinho</b></li>
+          <li>+20 brincadeiras de dia de chuva e apartamento, com selo de barulho para escolher as silenciosas em reunião</li>
+          <li>Agenda de férias de quem trabalha, com uma semana de exemplo preenchida</li>
+          <li>Quadro de rotina visual para a criança</li>
+        </ul>
+        <a class="btn" id="buy-b" href="https://pay.cakto.com.br/35wjmzh_1379821">Quero as Férias Completas</a>
+      </div>
+    </div>
+    <div class="guar">
+      <div class="seal">7<small>dias</small></div>
+      <p style="margin:0"><b>Garantia de 7 dias.</b> Se o material não servir para a sua família, peça o reembolso dentro de 7 dias e você recebe o valor de volta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap" style="max-width:760px">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Para qual idade é?</summary><p>De 3 a 8 anos. Cada brincadeira mostra a faixa de idade. Para menores de 3 anos, um adulto precisa ficar no mesmo cômodo o tempo todo, então o material não é indicado para essa idade.</p></details>
+    <details><summary>Preciso comprar alguma coisa?</summary><p>Não. As brincadeiras usam fita crepe, caixas, lençol, almofadas, meias, potes e papel. Coisas que quase toda casa tem.</p></details>
+    <details><summary>Quanto tempo cada brincadeira segura a criança?</summary><p>Entre 15 e 60 minutos, em média, dependendo da brincadeira e da criança. Não existe garantia de tempo: nos primeiros dias costuma durar menos, e vai aumentando com o hábito.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, chega no seu e-mail o link para baixar os PDFs. Dá para ler no celular e imprimir só os cartões.</p></details>
+    <details><summary>Preciso imprimir?</summary><p>Não é obrigatório. As fichas funcionam no celular. Os cartões e a placa da porta ficam melhores impressos.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia para pedir o reembolso.</p></details>
+    <details><summary>Qual a diferença entre os planos?</summary><p>O Brincar Sozinho tem as 30 brincadeiras e os cartões. O Férias Completas tem tudo isso e mais 20 brincadeiras de dia de chuva e apartamento, a agenda de férias de quem trabalha e o quadro de rotina da criança.</p></details>
+  </div>
+</section>
+
+<section class="band yel" style="text-align:center">
+  <div class="wrap">
+    <p class="big" style="margin-bottom:18px">Menos "e agora?" na hora da reunião.</p>
+    <a class="btn alt" href="#planos">Ver os planos</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Brincar Sozinho · Pré-Escola em Casa · Instagram @preescolaemcasa<br>
+    CNPJ 56.418.923/0001-12 · Pagamento processado pela Cakto.<br>
+    Material de ideias de brincadeiras, de caráter informativo. Não substitui a supervisão de um adulto nem a orientação do pediatra.
+  </div>
+</footer>
+</body>
+</html>
