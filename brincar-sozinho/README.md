@@ -5,6 +5,8 @@ Página de vendas do **Brincar Sozinho** (planos de R$ 19,90 e R$ 29,90, checkou
 - **Projeto no Cloudflare Pages:** `brincar-sozinho` (upload direto, igual ao `kit-vtr-site`)
 - **Domínio:** `brincar.vtrperformance.com.br` (CNAME `brincar` no Registro.br apontando para o endereço `.pages.dev` do projeto)
 
+> **Atenção ao criar projetos novos na Cloudflare:** crie como **Pages** (aba Pages → Upload assets), não como **Worker**. O destino do CNAME precisa terminar em `.pages.dev`. Um Worker (`...workers.dev`) não funciona com o DNS no Registro.br.
+
 ## Arquivos
 
 | Arquivo | Para que serve |
