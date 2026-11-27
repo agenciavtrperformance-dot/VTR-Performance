@@ -16,6 +16,12 @@ Página de vendas do **Brincar Sozinho** (planos de R$ 19,90 e R$ 29,90, checkou
 
 Compacte `index.html` e `_headers` num `.zip`, com os dois na raiz do arquivo. Na Cloudflare, abra o projeto `brincar-sozinho` → **Deployments** → **Create new deployment** e envie o zip.
 
-## Pendente
+## Meta Pixel (`1512055977691996`)
 
-- **Meta Pixel:** o `index.html` ainda tem só o comentário `<!-- META PIXEL: ... -->`. Cole o código do pixel no lugar dele antes de anunciar.
+| Evento | Quando dispara |
+|---|---|
+| `PageView` | Ao abrir a página (código padrão da Meta no `<head>`) |
+| `ViewContent` | Ao rolar até a metade da página |
+| `InitiateCheckout` | No clique em "Quero o Brincar Sozinho" (valor R$ 19,90) ou "Quero as Férias Completas" (valor R$ 29,90) |
+
+A compra (`Purchase`) é registrada pela Cakto: configure o mesmo pixel nos dois produtos de lá.

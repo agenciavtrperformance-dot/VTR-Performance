@@ -7,7 +7,20 @@
 <meta name="description" content="30 brincadeiras de autonomia para crianças de 3 a 8 anos brincarem enquanto você trabalha por perto. Sem tela, com o que tem em casa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<!-- META PIXEL: colar aqui o código do pixel antes de publicar no domínio final -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1512055977691996');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 <style>
 /* VOICE: acolhedora, prática, sem culpa — fala com pai e mãe que trabalham
    IDEA: a página se comporta como o próprio material: fichas, cartões recortáveis e fita crepe
@@ -76,6 +89,9 @@ footer{padding:28px max(5vw,16px);font-size:14px;opacity:.8;border-top:1px solid
 </style>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1512055977691996&ev=PageView&noscript=1"
+/></noscript>
 
 <header class="top">
   <div class="logo">Brincar <span>Sozinho</span></div>
@@ -266,5 +282,27 @@ footer{padding:28px max(5vw,16px);font-size:14px;opacity:.8;border-top:1px solid
     Material de ideias de brincadeiras, de caráter informativo. Não substitui a supervisão de um adulto nem a orientação do pediatra.
   </div>
 </footer>
+<script>
+/* Eventos do Meta Pixel: ViewContent ao rolar 50% da página e InitiateCheckout nos botões de compra */
+(function(){
+  var vistos=false;
+  function rolagem(){
+    if(vistos)return;
+    var max=document.documentElement.scrollHeight-innerHeight;
+    if(max>0&&scrollY/max>=.5){vistos=true;fbq('track','ViewContent',{content_name:'Brincar Sozinho',content_type:'product',currency:'BRL'});removeEventListener('scroll',rolagem);}
+  }
+  addEventListener('scroll',rolagem,{passive:true});
+  var planos={'buy-a':{nome:'Brincar Sozinho',valor:19.90},'buy-b':{nome:'Férias Completas',valor:29.90}};
+  Object.keys(planos).forEach(function(id){
+    var a=document.getElementById(id);if(!a)return;
+    a.addEventListener('click',function(e){
+      var p=planos[id];
+      fbq('track','InitiateCheckout',{content_name:p.nome,content_type:'product',value:p.valor,currency:'BRL'});
+      if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+      e.preventDefault();setTimeout(function(){location.href=a.href;},180); /* dá tempo do evento sair antes de abrir o checkout */
+    });
+  });
+})();
+</script>
 </body>
 </html>
