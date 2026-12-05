@@ -11,12 +11,19 @@ Página de vendas do **Brincar Sozinho** (planos de R$ 19,90 e R$ 29,90, checkou
 
 | Arquivo | Para que serve |
 |---|---|
-| `index.html` | A página inteira (HTML, CSS e o desenho do topo num arquivo só) |
+| `index.html` | A página inteira (HTML e CSS num arquivo só) |
+| `img/` | Mockup do topo, imagens de cada material e dos bônus (feitas com as páginas reais do PDF) e a imagem de compartilhamento |
 | `_headers` | Cabeçalhos de segurança usados pela Cloudflare |
+
+### Estrutura da página
+
+Título, subtítulo, mockup, botão → O que você vai receber (4 materiais) → Bônus (2) → Card com os 2 planos e garantia → Perguntas frequentes → Chamada final. No celular, uma barra fixa com "a partir de R$ 19,90" aparece depois do botão do topo.
+
+**Depoimentos:** a seção está pronta e comentada no `index.html`. Coloque só depoimentos reais, com autorização de quem escreveu.
 
 ## Publicar ou atualizar
 
-Compacte `index.html` e `_headers` num `.zip`, com os dois na raiz do arquivo. Na Cloudflare, abra o projeto `brincar-sozinho` → **Deployments** → **Create new deployment** e envie o zip.
+Compacte `index.html`, `_headers` e a pasta `img/` num `.zip`, com tudo na raiz do arquivo. Na Cloudflare, abra o projeto `brincar-sozinho` → **Deployments** → **Create new deployment** e envie o zip.
 
 ## Meta Pixel (`1512055977691996`)
 
